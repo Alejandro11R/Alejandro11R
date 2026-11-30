@@ -19,6 +19,7 @@
 - <img src="assets/icons/graduation-cap.svg" width="18" height="18" align="absmiddle" alt=""> Systems Engineering student at **Fundación Universitaria de Popayán (FUP)**, researcher in the **SEINSOFT** seedbed (**LOGICIEL** research group).
 - <img src="assets/icons/flask-conical.svg" width="18" height="18" align="absmiddle" alt=""> Developer and researcher in cyber-physical IoT systems, machine learning applied to precision livestock farming, and predictive analytics for higher education.
 - <img src="assets/icons/rocket.svg" width="18" height="18" align="absmiddle" alt=""> Systems craftsman building high-performance applications with **Rust**, **Tauri v2**, **React 19 / TypeScript**, and Linux environments.
+- <img src="assets/icons/briefcase.svg" width="18" height="18" align="absmiddle" alt=""> Software Developer (TIC Social Practice) at **Gobernación del Cauca – SED Cauca**, building transactional capture & audit modules for **TRANESCOLAR** with **Oracle APEX** and **PL/SQL**.
 - <img src="assets/icons/shield-check.svg" width="18" height="18" align="absmiddle" alt=""> Research interests: Artificial Intelligence, cyber-physical IoT architectures, software architecture & quality attributes evaluation (QAW / ATAM), and Prompt Engineering.
 - <img src="assets/icons/hand.svg" width="18" height="18" align="absmiddle" alt=""> **Languages:** Español (Native) · English (A1) · Português (Intermediário).
 - <img src="assets/icons/briefcase.svg" width="18" height="18" align="absmiddle" alt=""> **Open to new opportunities** · [CvLAC Profile](https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0002428675)
@@ -42,6 +43,7 @@
 - **[N_queens](https://github.com/Medina07P/N_queens)**: Metaheuristic AI solution for the classic N-Queens problem using Genetic Algorithms (selection, crossover, mutation, and fitness evaluation) with an interactive UI and REST API.
 - **[Tienda Electrónica (Software Architecture)](https://github.com/Alejandro11R/Tienda-Electronica)**: Architectural design and quality evaluation applying the **Quality Attribute Workshop (QAW)** methodology. Prioritized performance efficiency, reliability, maintainability, and security scenarios with layered architecture and SOLID principles.
 - **[Verify](https://github.com/Alejandro11R/verify)**: Ultra-fast local Git hook written in **Rust** that intercepts leaked credentials, `.env` files, and API keys during `pre-commit` and `pre-push` in milliseconds before reaching remote repositories.
+- **[SVM Fashion-MNIST Classifier](https://github.com/Alejandro11R/SVM)**: Clothing image classifier built with Support Vector Machines (`scikit-learn`), served through a **FastAPI** REST API and web interface.
 
 ---
 
