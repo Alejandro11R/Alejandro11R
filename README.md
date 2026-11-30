@@ -68,6 +68,7 @@
 ![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Oracle APEX](https://img.shields.io/badge/Oracle_APEX-F80000?style=flat-square&logo=oracle&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 
 **AI, IoT & Systems**
@@ -89,9 +90,11 @@
 - **Distinction:** **Talento FUP "Semilleros que Inspiran 2025"** (Fundación Universitaria de Popayán).
 - **Software Copyright:** Official Software Registration for **MilkFlow** by the National Copyright Directorate of Colombia (**DNDA**, Libro 13-106-307).
 - **Certifications:**
+  - *Java Senior, Full Stack, Backend & Junior Developer* (Dev Senior Code, Nov 2026).
   - *Generative AI: Prompt Engineering Basics* (IBM / Coursera).
   - *Cómo resolver problemas y tomar decisiones con eficacia* (University of California, Irvine / Coursera).
   - *Taller Internacional de Requisitos en Inteligencia Artificial* (LIFIA / Universidad Nacional de La Plata, Argentina).
+  - *Elicitación de Requerimientos: técnicas y experiencias* (Red Argentina de Ing. de Requerimientos / UNTDF, Nov 2026) & *Programación Competitiva con Pensamiento Computacional* (SeinSoft / FUP, Nov 2026).
 
 ---
 
