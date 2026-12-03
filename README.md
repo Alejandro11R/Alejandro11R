@@ -100,8 +100,10 @@
 - **Software Copyright:** Official Software Registration for **MilkFlow** by the National Copyright Directorate of Colombia (**DNDA**, Libro 13-106-307).
 - **Certifications:**
   - *Java Senior, Full Stack, Backend & Junior Developer* (Dev Senior Code, Nov 2026).
-  - *Generative AI: Prompt Engineering Basics* (IBM / Coursera).
-  - *Cómo resolver problemas y tomar decisiones con eficacia* (University of California, Irvine / Coursera).
+  - *Artificial Intelligence Fundamentals with Capstone Project* & *AI Literacy* (IBM SkillsBuild / Credly, 2026).
+  - *Endpoint Security* & *Introduction to Cybersecurity* (Cisco Networking Academy / Credly, 2025).
+  - *Generative AI: Prompt Engineering Basics* & *Developing Interpersonal Skills* (IBM / Coursera, 2025).
+  - *Cómo resolver problemas y tomar decisiones con eficacia* (University of California, Irvine / Coursera, 2025).
   - *Taller Internacional de Requisitos en Inteligencia Artificial* (LIFIA / Universidad Nacional de La Plata, Argentina).
   - *Elicitación de Requerimientos: técnicas y experiencias* (Red Argentina de Ing. de Requerimientos / UNTDF, Nov 2026) & *Programación Competitiva con Pensamiento Computacional* (SeinSoft / FUP, Nov 2026).
 
