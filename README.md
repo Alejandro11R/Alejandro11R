@@ -39,11 +39,14 @@
 
 ## <img src="assets/icons/rocket.svg" width="20" height="20" align="absmiddle" alt=""> Featured projects
 
+- **[REMEMBER](https://github.com/Alejandro11R/REMEMBER-desktop)**: Local-First personal workstation & study app ([isremember.com](https://www.isremember.com)) built with **Tauri v2**, **Rust**, **SQLite (WAL + FTS5)**, and **React**. Lightweight ~35–60 MB RAM footprint featuring notes, tasks, SM-2 spaced-repetition flashcards, offline guest mode, and Google Classroom integration.
 - **[MusicX (Cadence)](https://github.com/Alejandro11R/MusicX)**: High-performance, lightweight desktop music launcher and focus engine built with **Rust** and **Tauri v2**. Features Unix domain socket IPC with `mpv`, YouTube stream resolution via `yt-dlp`, real-time audio FX filters (Lo-Fi, Bass Boost, Nightcore), 60 fps synced lyrics engine (LRCLib), and an integrated CLI client (`cadence-cli`).
-- **[N_queens](https://github.com/Medina07P/N_queens)**: Metaheuristic AI solution for the classic N-Queens problem using Genetic Algorithms (selection, crossover, mutation, and fitness evaluation) with an interactive UI and REST API.
-- **[Tienda Electrónica (Software Architecture)](https://github.com/Alejandro11R/Tienda-Electronica)**: Architectural design and quality evaluation applying the **Quality Attribute Workshop (QAW)** methodology. Prioritized performance efficiency, reliability, maintainability, and security scenarios with layered architecture and SOLID principles.
+- **[Aether Download Accelerator](https://github.com/Alejandro11R/aether-accelerator)**: Cross-platform multi-threaded download accelerator built with **Python (`aiohttp`)** featuring 1–32 dynamic TCP segments, WebSocket real-time telemetry, hardened local security, Manifest V3 browser extension, and a lightweight *Static-Glass* UI for Linux (Hyprland/Wayland), Windows, and macOS.
 - **[Verify](https://github.com/Alejandro11R/verify)**: Ultra-fast local Git hook written in **Rust** that intercepts leaked credentials, `.env` files, and API keys during `pre-commit` and `pre-push` in milliseconds before reaching remote repositories.
+- **[alejodots](https://github.com/Alejandro11R/alejodots)**: Lightweight **Hyprland** desktop configuration (**Shell & Lua**) tailored for modest hardware, featuring modular scripts and safe `--dry-run` install, update, and uninstall tooling.
 - **[SVM Fashion-MNIST Classifier](https://github.com/Alejandro11R/SVM)**: Clothing image classifier built with Support Vector Machines (`scikit-learn`), served through a **FastAPI** REST API and web interface.
+- **[N_queens](https://github.com/Medina07P/N_queens)**: Metaheuristic AI solution for the classic N-Queens problem using Genetic Algorithms (selection, crossover, mutation, and fitness evaluation) with an interactive UI and REST API.
+- **Tienda Electrónica (Software Architecture)**: Architectural design and quality evaluation applying the **Quality Attribute Workshop (QAW)** methodology. Prioritized performance efficiency, reliability, maintainability, and security scenarios with layered architecture and SOLID principles.
 
 ---
 
@@ -58,6 +61,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 <br/>
 ![Español](https://img.shields.io/badge/Espa%C3%B1ol-Nativo-0A66C2?style=flat-square)
@@ -70,7 +74,9 @@
 ![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Oracle APEX](https://img.shields.io/badge/Oracle_APEX-F80000?style=flat-square&logo=oracle&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 
 **AI, IoT & Systems**
