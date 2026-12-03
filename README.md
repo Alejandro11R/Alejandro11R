@@ -46,6 +46,7 @@
 - **[alejodots](https://github.com/Alejandro11R/alejodots)**: Lightweight **Hyprland** desktop configuration (**Shell & Lua**) tailored for modest hardware, featuring modular scripts and safe `--dry-run` install, update, and uninstall tooling.
 - **[SVM Fashion-MNIST Classifier](https://github.com/Alejandro11R/SVM)**: Clothing image classifier built with Support Vector Machines (`scikit-learn`), served through a **FastAPI** REST API and web interface.
 - **[N_queens](https://github.com/Medina07P/N_queens)**: Metaheuristic AI solution for the classic N-Queens problem using Genetic Algorithms (selection, crossover, mutation, and fitness evaluation) with an interactive UI and REST API.
+- **[Estación Ambiental IoT](https://github.com/Alejandro11R/EstacionAmbiental-IoT)**: Real-time IoT environmental monitoring station built with **ESP32** and OOP **C++**, reading DHT22 (temperature/humidity) and LDR light sensors with automated thermal LED alerts and ThingSpeak cloud telemetry.
 - **Tienda Electrónica (Software Architecture)**: Architectural design and quality evaluation applying the **Quality Attribute Workshop (QAW)** methodology. Prioritized performance efficiency, reliability, maintainability, and security scenarios with layered architecture and SOLID principles.
 
 ---
