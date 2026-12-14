@@ -39,6 +39,7 @@
 
 ## <img src="assets/icons/rocket.svg" width="20" height="20" align="absmiddle" alt=""> Featured projects
 
+- **PulseSLV — V Campus Party FUP Hackathon 2026 (Hospital Susana López de Valencia)**: 32-hour hackathon operational copilot & AI executive assistant built with **Python (FastAPI, Pydantic)**, **SQLite (WAL)**, and **React / Vite / Tailwind CSS** to monitor ICU bed occupancy, ER triage wait times, critical pharmacy stock, and operating room utilization (Cert. [`E410C302`](https://fupvirtual.edu.co/certificados/?tipo=1&id=E410C302)).
 - **[REMEMBER](https://github.com/Alejandro11R/REMEMBER-desktop)**: Local-First personal workstation & study app ([isremember.com](https://www.isremember.com)) built with **Tauri v2**, **Rust**, **SQLite (WAL + FTS5)**, and **React**. Lightweight ~35–60 MB RAM footprint featuring notes, tasks, SM-2 spaced-repetition flashcards, offline guest mode, and Google Classroom integration.
 - **[MusicX (Cadence)](https://github.com/Alejandro11R/MusicX)**: High-performance, lightweight desktop music launcher and focus engine built with **Rust** and **Tauri v2**. Features Unix domain socket IPC with `mpv`, YouTube stream resolution via `yt-dlp`, real-time audio FX filters (Lo-Fi, Bass Boost, Nightcore), 60 fps synced lyrics engine (LRCLib), and an integrated CLI client (`cadence-cli`).
 - **[Aether Download Accelerator](https://github.com/Alejandro11R/aether-accelerator)**: Cross-platform multi-threaded download accelerator built with **Python (`aiohttp`)** featuring 1–32 dynamic TCP segments, WebSocket real-time telemetry, hardened local security, Manifest V3 browser extension, and a lightweight *Static-Glass* UI for Linux (Hyprland/Wayland), Windows, and macOS.
@@ -99,6 +100,7 @@
 - **Distinction:** **Talento FUP "Semilleros que Inspiran 2025"** (Fundación Universitaria de Popayán).
 - **Software Copyright:** Official Software Registration for **MilkFlow** by the National Copyright Directorate of Colombia (**DNDA**, Libro 13-106-307).
 - **Certifications:**
+  - *Quinta Edición del Campus Party FUP Hackathon 2026 (32 h)* — Fundación Universitaria de Popayán ([Cert. `E410C302`](https://fupvirtual.edu.co/certificados/?tipo=1&id=E410C302), Sep 2026).
   - *Java Senior, Full Stack, Backend & Junior Developer* (Dev Senior Code, Nov 2026).
   - *Artificial Intelligence Fundamentals with Capstone Project* & *AI Literacy* (IBM SkillsBuild / Credly, 2026).
   - *Endpoint Security* & *Introduction to Cybersecurity* (Cisco Networking Academy / Credly, 2025).
